@@ -1,0 +1,5 @@
+{
+  "name": "Claude Code",
+  "description": "在 Issue / PR 评论里 @claude，让 Claude 改代码、开 PR、做 review。",
+  "categories": ["Automation"]
+}
